@@ -23,7 +23,6 @@ use report_customsql\local\query;
 use report_customsql\local\category;
 use templatable;
 
-
 /**
  * Renderable class to show the query item in category page.
  *

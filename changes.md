@@ -1,6 +1,14 @@
 # Change log for the Ad-hoc database queries report
 
-This version is compatible with Moodle 4.5+ and 5.0.
+This version is compatible with Moodle 5.2+.
+
+## Changes in 4.5
+
+* This version requires Moodle 5.2 and supports Moodle 5.2 and 5.3.
+
+Coding style: The forbidden `unserialize()` function has been replaced with `unserialize_array()` when
+reading saved query parameters, and other moodle-cs issues have been fixed so that all CI checks pass.
+
 
 ## Changes in 4.4
 

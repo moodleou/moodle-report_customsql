@@ -24,10 +24,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026021600;
-$plugin->requires  = 2024042200;
+$plugin->version   = 2026122100;
+$plugin->requires  = 2026042000; // Requires Moodle 5.2.0.
 $plugin->component = 'report_customsql';
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = '4.4 for Moodle 4.5+ and compatible with Moodle 5.0+';
+$plugin->release   = '4.5 for Moodle 5.2+';
+$plugin->supported = [502, 503];
 
 $plugin->outestssufficient = true;

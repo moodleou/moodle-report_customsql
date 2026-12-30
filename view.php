@@ -85,7 +85,7 @@ if ($report->runable == 'manual') {
         $mform = new report_customsql_view_form(report_customsql_url($relativeurl), $queryparams);
         $formdefaults = [];
         if ($report->queryparams) {
-            foreach (unserialize($report->queryparams) as $queryparam => $defaultvalue) {
+            foreach (unserialize_array($report->queryparams) ?: [] as $queryparam => $defaultvalue) {
                 $formdefaults[$queryparams[$queryparam]] = $defaultvalue;
             }
         }

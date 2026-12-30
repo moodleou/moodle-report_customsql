@@ -41,7 +41,7 @@ has contributions from many others, as can be seen in the git log. Thanks all.
 
 ## Installation and set-up
 
-This plugin should be compatible with Moodle 3.3+.
+This plugin requires Moodle 5.2+.
 
 ### Install from the plugins database
 

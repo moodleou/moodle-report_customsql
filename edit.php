@@ -59,7 +59,7 @@ if ($id) {
         throw new moodle_exception('invalidreportid', 'report_customsql', report_customsql_url('index.php'), $id);
     }
     $reportquerysql = $report->querysql;
-    $queryparams = !empty($report->queryparams) ? unserialize($report->queryparams) : [];
+    $queryparams = !empty($report->queryparams) ? (unserialize_array($report->queryparams) ?: []) : [];
     foreach ($queryparams as $param => $value) {
         $report->{'queryparam' . $param} = $value;
     }
